@@ -3,7 +3,7 @@
 
 package:
   name: r-goeveg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 347388cf859763200e353c17cb4b52707e00d6627e34ed29bde22d7534a497ea
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
